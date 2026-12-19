@@ -82,4 +82,3 @@ document.querySelector('#quick-submit')?.addEventListener('click', () => {
 });
 
 showStep(1);
-
