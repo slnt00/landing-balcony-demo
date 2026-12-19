@@ -73,12 +73,12 @@ document.querySelectorAll('.quiz-back').forEach((button) => {
 });
 
 document.querySelector('#demo-submit')?.addEventListener('click', () => {
-  if (quizStatus) quizStatus.textContent = 'Это демо-концепт: контактные данные не отправляются на сервер и не записываются в браузерное хранилище сайта. Автозаполнение зависит от браузера.';
+  if (quizStatus) quizStatus.textContent = 'Подбор завершён. Заявка из этого демо не отправлена.';
 });
 
 document.querySelector('#quick-submit')?.addEventListener('click', () => {
   const message = document.querySelector('#quick-message');
-  if (message) message.textContent = 'Это демо-концепт: данные не отправляются на сервер и не записываются в браузерное хранилище сайта. Автозаполнение зависит от браузера.';
+  if (message) message.textContent = 'Заявка из этого демо не отправлена.';
 });
 
 showStep(1);
